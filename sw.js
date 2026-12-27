@@ -1,4 +1,4 @@
-const CACHE_NAME = 'parenting-concierge-v2.1-memo';
+const CACHE_NAME = 'parenting-concierge-v2.1-memo-copy2';
 const CORE_ASSETS = ['./index.html', './style.css', './manifest.webmanifest', './kotora-192.png', './kotora-512.png', './parenting.png'];
 const scope = self.registration.scope;
 const assets = new Set(CORE_ASSETS.map(path => new URL(path, scope).href));
